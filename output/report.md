@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-11-28T15:52:33+00:00
+Updated: 2026-11-29T15:55:00+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -80,12 +80,6 @@ Updated: 2026-11-28T15:52:33+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Royal Hospital Kilmainham, home of IMMA. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Festive Explorer: free family art workshops at IMMA Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Ro
 
-## [Fidelio Trio: a free lunchtime concert in Glasnevin](https://commons.wikimedia.org/wiki/File:GlasnevinWM.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Glasnevin, Dublin. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Fidelio Trio: a free lunchtime concert in Glasnevin Hear Steve Reich’s Different Trains at the National Botanic Gardens, with the Fidelio Trio joined by Elizabeth Cooney and 
-
 ## [Free photography workshop for parents and educators at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -121,3 +115,9 @@ Updated: 2026-11-28T15:52:33+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Terminal 2 at Dublin Airport. · Doyler79 · CC BY 3.0 · resized · Photo source · Licence FREE EVENT Dublin Shooting Stars Choir: free Christmas music at Dublin Airport Dunshaughlin’s Shooting Stars Choir welcomes people home with a festive performance in Terminal 2 Arrivals. Ven
+
+## [SoCircular Christmas Market at Dublin City Hall](https://commons.wikimedia.org/wiki/File:Dublin_City_Hall_2018a.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · City Hall on Dame Street, Dublin. · Antony-22 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin SoCircular Christmas Market at Dublin City Hall Browse local makers and reuse-focused gifts in City Hall, with choir performances during the day. Admission is free;
