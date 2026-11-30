@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-11-29T15:55:00+00:00
+Updated: 2026-11-30T19:47:45+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -98,12 +98,6 @@ Updated: 2026-11-29T15:55:00+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Jan Steen (1626–1679), The Marriage Feast at Cana, 1665–1670. Photo, National Gallery of Ireland. FREE EVENT Dublin Jan Steen: Sacred and Profane | Free Dublin Art Exhibition Discover a free art exhibition in Dublin at the National Gallery of Ireland: Jan Steen’s Sacred and Profane brings together T
 
-## [Richmond Barracks Winter Fair](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Richmond Barracks Winter Fair Pick up lunch from Little Lucky’s Pizza or browse Corleggy Cheeses and Gourmet Grub Bakery. If you’re staying for 
-
 ## [Sharon Murphy: free photography exhibition at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -121,3 +115,9 @@ Updated: 2026-11-29T15:55:00+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · City Hall on Dame Street, Dublin. · Antony-22 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin SoCircular Christmas Market at Dublin City Hall Browse local makers and reuse-focused gifts in City Hall, with choir performances during the day. Admission is free;
+
+## [Song Cycle: free singer-songwriter night at Whelan’s](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Song Cycle: free singer-songwriter night at Whelan’s A songwriter night in Whelan’s front-window bar, hosted by Tony McLoughlin. If you want to 
