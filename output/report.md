@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-11-30T19:47:45+00:00
+Updated: 2026-12-02T03:44:30+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -116,8 +116,8 @@ Updated: 2026-11-30T19:47:45+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · City Hall on Dame Street, Dublin. · Antony-22 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin SoCircular Christmas Market at Dublin City Hall Browse local makers and reuse-focused gifts in City Hall, with choir performances during the day. Admission is free;
 
-## [Song Cycle: free singer-songwriter night at Whelan’s](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+## [Temple Bar Food & Farmers Market](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Song Cycle: free singer-songwriter night at Whelan’s A songwriter night in Whelan’s front-window bar, hosted by Tony McLoughlin. If you want to 
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Temple Bar Food & Farmers Market Head to Meeting House Square on Saturday morning to browse the vegetable and cheese stalls. Come closer to lunc
