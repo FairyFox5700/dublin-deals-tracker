@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-03T08:24:21+00:00
+Updated: 2026-12-04T15:28:17+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -56,23 +56,29 @@ Updated: 2026-12-03T08:24:21+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Christmas Constellations: free family art at Draíocht Make winter stars and constellations together in a one-hour workshop. Choose one of the
 
+## [Cuasnóg: free lantern and sound exhibition at Smock Alley](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Cuasnóg: free lantern and sound exhibition at Smock Alley Step into an installation of Tom Meskell’s handcrafted lanterns with a soundscape by L
+
 ## [Dublin by Dusk: free Live Aid exhibition evening](https://commons.wikimedia.org/wiki/File:National_Photographic_Archive,_Dublin.JPG)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** The National Photographic Archive in Temple Bar, Dublin. · DubhEire · CC0 · resized · Photo source · Licence FREE EVENT Dublin Dublin by Dusk: free Live Aid exhibition evening Explore the Live Aid exhibition after normal daytime hours, with recorded music from the 1985 concerts. This is an exhibitio
 
+## [Dublin Twinkle Trail: free Christmas lights walk](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Dublin Twinkle Trail: free Christmas lights walk Start at the GPO on O’Connell Street for the Christmas projection. Cross the rainbow arches on 
+
 ## [Elf Prints and Patterns: free family workshop at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Elf Prints and Patterns: free family workshop at Draíocht Try inks and mono-printing to make an elf-themed artwork. Choose the early or late 
-
-## [Enniscorthy Community College Christmas Market](https://freebie.ie/free-events/wexford/enniscorthy-community-college-christmas-market-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** College-supplied fundraising poster. Market: Thursday 3 December 2026, 5–8pm; free entry, optional donations. FREE EVENT Wexford Enniscorthy Community College Christmas Market Browse local crafts, gifts and festive food at Enniscorthy Community College on Thursday 3 December, 5–8pm. Look out for Oll
 
 ## [Festive Explorer: free family art workshops at IMMA](https://commons.wikimedia.org/wiki/File:RHKilmainhan.jpg)
 - **Category:** entertainment
@@ -86,6 +92,24 @@ Updated: 2026-12-03T08:24:21+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free photography workshop for parents and educators at Draíocht Explore framing and layering images with artist-educator Liadh Connolly. No p
 
+## [Free Solstice Light poetry and storytelling in Sandycove](https://commons.wikimedia.org/wiki/File:Solstice_Arts_Centre_-_2025-12-26.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free Solstice Light poetry and storytelling in Sandycove Hear live poetry and storytelling in Irish and English among the artworks at the Solstice Light launch. Venue: Sm
+
+## [Free TradFest family céilí in North Clondalkin](https://freebie.ie/free-events/dublin/dublin-tradfest-family-ceili-north-clondalkin-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** FREE EVENT Dublin Free TradFest family céilí in North Clondalkin Bring the family to North Clondalkin Library for a lunchtime céilí as part of TradFest 2027. The festival says everyone is welcome and there’s nothing to book. Venue: North Clondalkin Library, Clondalkin, Dublin 22 When: Saturday 23 Ja
+
+## [Free winter solstice tour at the National Museum](https://commons.wikimedia.org/wiki/File:Solstice_Arts_Centre_-_2025-12-26.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free winter solstice tour at the National Museum Find out how Newgrange lines up with the winter solstice, and see burial objects and Bronze Age sun symbols in the museum
+
 ## [Henry Street and Mary Street Christmas Market](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -97,27 +121,3 @@ Updated: 2026-12-03T08:24:21+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Jan Steen (1626–1679), The Marriage Feast at Cana, 1665–1670. Photo, National Gallery of Ireland. FREE EVENT Dublin Jan Steen: Sacred and Profane | Free Dublin Art Exhibition Discover a free art exhibition in Dublin at the National Gallery of Ireland: Jan Steen’s Sacred and Profane brings together T
-
-## [Sharon Murphy: free photography exhibition at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Sharon Murphy: free photography exhibition at Draíocht Look at how a photograph changes familiar places: Murphy’s images use empty stages, ca
-
-## [Shooting Stars Choir: free Christmas music at Dublin Airport](https://commons.wikimedia.org/wiki/File:T2Dublin_Airport-doyler79.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Terminal 2 at Dublin Airport. · Doyler79 · CC BY 3.0 · resized · Photo source · Licence FREE EVENT Dublin Shooting Stars Choir: free Christmas music at Dublin Airport Dunshaughlin’s Shooting Stars Choir welcomes people home with a festive performance in Terminal 2 Arrivals. Ven
-
-## [SoCircular Christmas Market at Dublin City Hall](https://commons.wikimedia.org/wiki/File:Dublin_City_Hall_2018a.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · City Hall on Dame Street, Dublin. · Antony-22 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin SoCircular Christmas Market at Dublin City Hall Browse local makers and reuse-focused gifts in City Hall, with choir performances during the day. Admission is free;
-
-## [Temple Bar Food & Farmers Market](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Temple Bar Food & Farmers Market Head to Meeting House Square on Saturday morning to browse the vegetable and cheese stalls. Come closer to lunc
