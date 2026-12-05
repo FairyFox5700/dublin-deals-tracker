@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-04T15:28:17+00:00
+Updated: 2026-12-05T15:59:04+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -108,16 +108,16 @@ Updated: 2026-12-04T15:28:17+00:00
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free winter solstice tour at the National Museum Find out how Newgrange lines up with the winter solstice, and see burial objects and Bronze Age sun symbols in the museum
+- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free winter solstice tour at the National Museum Find out how Newgrange lines up with the winter solstice and see burial finds and Bronze Age sun symbols at the museum. A
+
+## [Glasnevin Sustainable Christmas Craft Market](https://commons.wikimedia.org/wiki/File:GlasnevinWM.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · Glasnevin, Dublin. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Glasnevin Sustainable Christmas Craft Market Browse more than 60 stalls of sustainable gifts, crafts and seasonal treats at the National Botanic Gardens. The market runs 10am
 
 ## [Henry Street and Mary Street Christmas Market](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Henry Street and Mary Street Christmas Market Follow the stalls from Henry Street onto Mary Street for seasonal treats and Christmas decorations
-
-## [Jan Steen: Sacred and Profane | Free Dublin Art Exhibition](https://freebie.ie/free-events/dublin/jan-steen-sacred-and-profane)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Jan Steen (1626–1679), The Marriage Feast at Cana, 1665–1670. Photo, National Gallery of Ireland. FREE EVENT Dublin Jan Steen: Sacred and Profane | Free Dublin Art Exhibition Discover a free art exhibition in Dublin at the National Gallery of Ireland: Jan Steen’s Sacred and Profane brings together T
