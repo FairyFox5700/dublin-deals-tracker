@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-05T15:59:04+00:00
+Updated: 2026-12-06T16:00:09+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -74,6 +74,12 @@ Updated: 2026-12-05T15:59:04+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Dublin Twinkle Trail: free Christmas lights walk Start at the GPO on O’Connell Street for the Christmas projection. Cross the rainbow arches on 
 
+## [Echoes of Ireland: Free Dublin Castle Concerts](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Echoes of Ireland: Free Dublin Castle Concerts Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Rich
+
 ## [Elf Prints and Patterns: free family workshop at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -86,38 +92,32 @@ Updated: 2026-12-05T15:59:04+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Royal Hospital Kilmainham, home of IMMA. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Festive Explorer: free family art workshops at IMMA Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Ro
 
+## [Free New Year’s Day Concerts at Dublin Castle](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Dublin Castle Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy an
+
+## [Free New Year’s Day Concerts at Meeting House Square](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
+
 ## [Free photography workshop for parents and educators at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free photography workshop for parents and educators at Draíocht Explore framing and layering images with artist-educator Liadh Connolly. No p
 
+## [Free Santa Visit at Dún Laoghaire Shopping Centre](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-free-santa-shopping-centre-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** FREE EVENT Dublin Free Santa Visit at Dún Laoghaire Shopping Centre Bring the kids to meet Santa on Level 2. The council points visitors to the shopping centre side door. For a second free stop, head to The Space Between exhibition at nearby dlr LexIcon before 5pm. Venue: Level 2, Dún Laoghaire Shop
+
 ## [Free Solstice Light poetry and storytelling in Sandycove](https://commons.wikimedia.org/wiki/File:Solstice_Arts_Centre_-_2025-12-26.jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free Solstice Light poetry and storytelling in Sandycove Hear live poetry and storytelling in Irish and English among the artworks at the Solstice Light launch. Venue: Sm
-
-## [Free TradFest family céilí in North Clondalkin](https://freebie.ie/free-events/dublin/dublin-tradfest-family-ceili-north-clondalkin-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** FREE EVENT Dublin Free TradFest family céilí in North Clondalkin Bring the family to North Clondalkin Library for a lunchtime céilí as part of TradFest 2027. The festival says everyone is welcome and there’s nothing to book. Venue: North Clondalkin Library, Clondalkin, Dublin 22 When: Saturday 23 Ja
-
-## [Free winter solstice tour at the National Museum](https://commons.wikimedia.org/wiki/File:Solstice_Arts_Centre_-_2025-12-26.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free winter solstice tour at the National Museum Find out how Newgrange lines up with the winter solstice and see burial finds and Bronze Age sun symbols at the museum. A
-
-## [Glasnevin Sustainable Christmas Craft Market](https://commons.wikimedia.org/wiki/File:GlasnevinWM.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Glasnevin, Dublin. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Glasnevin Sustainable Christmas Craft Market Browse more than 60 stalls of sustainable gifts, crafts and seasonal treats at the National Botanic Gardens. The market runs 10am
-
-## [Henry Street and Mary Street Christmas Market](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Henry Street and Mary Street Christmas Market Follow the stalls from Henry Street onto Mary Street for seasonal treats and Christmas decorations
