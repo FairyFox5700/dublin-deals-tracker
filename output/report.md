@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-06T16:00:09+00:00
+Updated: 2026-12-07T20:19:39+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -56,6 +56,18 @@ Updated: 2026-12-06T16:00:09+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Christmas Constellations: free family art at Draíocht Make winter stars and constellations together in a one-hour workshop. Choose one of the
 
+## [Christmas Courtyard on O’Connell Street](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Christmas Courtyard on O’Connell Street Browse local stalls under a 40-foot Christmas tree. The programme includes the Midnight Toyshop circus, 
+
+## [Cló Gaelach: Free TradFest Calligraphy Workshop](https://freebie.ie/free-events/dublin/dublin-tradfest-clo-gaelach-calligraphy-tallaght-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** FREE EVENT Dublin Cló Gaelach: Free TradFest Calligraphy Workshop Try traditional Irish lettering and take home your own handwritten version of an Irish poem. The workshop introduces Ireland’s writing and printing traditions, including Ogham and Insular script. Venue: Community Hub, The Square Townc
+
 ## [Cuasnóg: free lantern and sound exhibition at Smock Alley](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -92,32 +104,20 @@ Updated: 2026-12-06T16:00:09+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Royal Hospital Kilmainham, home of IMMA. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Festive Explorer: free family art workshops at IMMA Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Ro
 
+## [Free Christmas elf magic show at Ballyogan Library](https://freebie.ie/free-events/dublin/dublin-ballyogan-library-christmas-elf-magic-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** FREE EVENT Dublin Free Christmas elf magic show at Ballyogan Library Genie Mackers brings a Christmas elf magic show to Ballyogan Library. Contact the library to reserve a place before making the trip. Venue: Ballyogan Library, Ballyogan, Dublin When: Saturday 12 December at 1pm. Entry: Free; bookin
+
+## [Free Dead Zoo Lab family tours and winter activities](https://commons.wikimedia.org/wiki/File:Collins_Barracks_Museum_courtyard_west.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The courtyard at Collins Barracks, Dublin. · Wikimedia Commons contributor (credited as “self”) · Public domain · resized · Photo source · Licence FREE EVENT Dublin Free Dead Zoo Lab family tours and winter activities Explore the museum’s animal specimens on a short family tour
+
 ## [Free New Year’s Day Concerts at Dublin Castle](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Dublin Castle Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy an
-
-## [Free New Year’s Day Concerts at Meeting House Square](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
-
-## [Free photography workshop for parents and educators at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free photography workshop for parents and educators at Draíocht Explore framing and layering images with artist-educator Liadh Connolly. No p
-
-## [Free Santa Visit at Dún Laoghaire Shopping Centre](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-free-santa-shopping-centre-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** FREE EVENT Dublin Free Santa Visit at Dún Laoghaire Shopping Centre Bring the kids to meet Santa on Level 2. The council points visitors to the shopping centre side door. For a second free stop, head to The Space Between exhibition at nearby dlr LexIcon before 5pm. Venue: Level 2, Dún Laoghaire Shop
-
-## [Free Solstice Light poetry and storytelling in Sandycove](https://commons.wikimedia.org/wiki/File:Solstice_Arts_Centre_-_2025-12-26.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Solstice Arts Centre in Navan. · 瑞丽江的河水 · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free Solstice Light poetry and storytelling in Sandycove Hear live poetry and storytelling in Irish and English among the artworks at the Solstice Light launch. Venue: Sm
