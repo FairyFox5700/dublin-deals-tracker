@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-07T20:19:39+00:00
+Updated: 2026-12-08T19:10:41+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -43,12 +43,6 @@ Updated: 2026-12-07T20:19:39+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** FREE EVENT Dublin Airfield Estate Farmers Market in Dundrum Browse seasonal fruit and preserves from Goode Food Co. or pick up pastries at Sarah’s Natural Kitchen. Fridays also bring fresh fish from Kilmore Seafresh. The market is a short uphill walk from Balally Luas stop. Venue: Airfield Estate, O
-
-## [Art and babies: free gallery tour at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Art and babies: free gallery tour at Draíocht A short gallery visit designed around parents, carers and non-walking babies. Feeding and cuddl
 
 ## [Christmas Constellations: free family art at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
@@ -121,3 +115,9 @@ Updated: 2026-12-07T20:19:39+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Dublin Castle Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy an
+
+## [Free New Year’s Day Concerts at Meeting House Square](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
