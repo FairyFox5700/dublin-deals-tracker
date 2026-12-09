@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-08T19:10:41+00:00
+Updated: 2026-12-09T21:53:27+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -44,6 +44,12 @@ Updated: 2026-12-08T19:10:41+00:00
 - **Match score:** 7.75/10
 - **Location/details:** FREE EVENT Dublin Airfield Estate Farmers Market in Dundrum Browse seasonal fruit and preserves from Goode Food Co. or pick up pastries at Sarah’s Natural Kitchen. Fridays also bring fresh fish from Kilmore Seafresh. The market is a short uphill walk from Balally Luas stop. Venue: Airfield Estate, O
 
+## [Alternative Anthems at Fibber Magees](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Alternative Anthems at Fibber Magees A Saturday rock set on the Main Stage, with Nasty Jams supporting. Venue: Main Stage, Fibber Magees, 80–81 
+
 ## [Christmas Constellations: free family art at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -67,6 +73,12 @@ Updated: 2026-12-08T19:10:41+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Cuasnóg: free lantern and sound exhibition at Smock Alley Step into an installation of Tom Meskell’s handcrafted lanterns with a soundscape by L
+
+## [Degani Piano Trio: free Sunday concert](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Degani Piano Trio: free Sunday concert Hear Tchaikovsky performed on violin, cello and piano in Parnell Square. Venue: Abbey Presbyterian Church
 
 ## [Dublin by Dusk: free Live Aid exhibition evening](https://commons.wikimedia.org/wiki/File:National_Photographic_Archive,_Dublin.JPG)
 - **Category:** entertainment
@@ -109,15 +121,3 @@ Updated: 2026-12-08T19:10:41+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The courtyard at Collins Barracks, Dublin. · Wikimedia Commons contributor (credited as “self”) · Public domain · resized · Photo source · Licence FREE EVENT Dublin Free Dead Zoo Lab family tours and winter activities Explore the museum’s animal specimens on a short family tour
-
-## [Free New Year’s Day Concerts at Dublin Castle](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Dublin Castle Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy an
-
-## [Free New Year’s Day Concerts at Meeting House Square](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
