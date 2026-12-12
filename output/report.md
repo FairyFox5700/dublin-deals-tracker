@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-11T23:59:21+00:00
+Updated: 2026-12-12T22:48:49+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -19,12 +19,6 @@ Updated: 2026-12-11T23:59:21+00:00
 - **Price:** Free
 - **Match score:** 8.15/10
 - **Location/details:** Six Dublin clubs: Aston Quay, Clontarf, Sandymount, Leopardstown, Westmanstown and Dún Laoghaire
-
-## [African Gospel Choir Dublin: free performance at IMMA](https://commons.wikimedia.org/wiki/File:RHKilmainhan.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Royal Hospital Kilmainham, home of IMMA. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin African Gospel Choir Dublin: free performance at IMMA A seasonal choir performance welcoming visitors of all ages. Venue: IMMA Reception, Royal Hospital
 
 ## [AIB Portrait Prize 2026: Free Art Exhibition in Dublin](https://freebie.ie/free-events/dublin/aib-portrait-prize-2026)
 - **Category:** entertainment
@@ -49,12 +43,6 @@ Updated: 2026-12-11T23:59:21+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Alternative Anthems at Fibber Magees A Saturday rock set on the Main Stage, with Nasty Jams supporting. Venue: Main Stage, Fibber Magees, 80–81 
-
-## [Christmas Constellations: free family art at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Christmas Constellations: free family art at Draíocht Make winter stars and constellations together in a one-hour workshop. Choose one of the
 
 ## [Christmas Courtyard on O’Connell Street](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
@@ -121,3 +109,15 @@ Updated: 2026-12-11T23:59:21+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The courtyard at Collins Barracks, Dublin. · Wikimedia Commons contributor (credited as “self”) · Public domain · resized · Photo source · Licence FREE EVENT Dublin Free Dead Zoo Lab family tours and winter activities Explore the museum’s animal specimens on a short family tour
+
+## [Free New Year’s Day Concerts at Dublin Castle](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Dublin Castle Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy an
+
+## [Free New Year’s Day Concerts at Meeting House Square](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
