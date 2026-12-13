@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-12T22:48:49+00:00
+Updated: 2026-12-13T22:23:36+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -38,12 +38,6 @@ Updated: 2026-12-12T22:48:49+00:00
 - **Match score:** 7.75/10
 - **Location/details:** FREE EVENT Dublin Airfield Estate Farmers Market in Dundrum Browse seasonal fruit and preserves from Goode Food Co. or pick up pastries at Sarah’s Natural Kitchen. Fridays also bring fresh fish from Kilmore Seafresh. The market is a short uphill walk from Balally Luas stop. Venue: Airfield Estate, O
 
-## [Alternative Anthems at Fibber Magees](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Alternative Anthems at Fibber Magees A Saturday rock set on the Main Stage, with Nasty Jams supporting. Venue: Main Stage, Fibber Magees, 80–81 
-
 ## [Christmas Courtyard on O’Connell Street](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -61,12 +55,6 @@ Updated: 2026-12-12T22:48:49+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Cuasnóg: free lantern and sound exhibition at Smock Alley Step into an installation of Tom Meskell’s handcrafted lanterns with a soundscape by L
-
-## [Degani Piano Trio: free Sunday concert](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Degani Piano Trio: free Sunday concert Hear Tchaikovsky performed on violin, cello and piano in Parnell Square. Venue: Abbey Presbyterian Church
 
 ## [Dublin by Dusk: free Live Aid exhibition evening](https://commons.wikimedia.org/wiki/File:National_Photographic_Archive,_Dublin.JPG)
 - **Category:** entertainment
@@ -98,12 +86,6 @@ Updated: 2026-12-12T22:48:49+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · Royal Hospital Kilmainham, home of IMMA. · William Murphy · CC BY-SA 2.0 · resized · Photo source · Licence FREE EVENT Dublin Festive Explorer: free family art workshops at IMMA Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Ro
 
-## [Free Christmas elf magic show at Ballyogan Library](https://freebie.ie/free-events/dublin/dublin-ballyogan-library-christmas-elf-magic-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** FREE EVENT Dublin Free Christmas elf magic show at Ballyogan Library Genie Mackers brings a Christmas elf magic show to Ballyogan Library. Contact the library to reserve a place before making the trip. Venue: Ballyogan Library, Ballyogan, Dublin When: Saturday 12 December at 1pm. Entry: Free; bookin
-
 ## [Free Dead Zoo Lab family tours and winter activities](https://commons.wikimedia.org/wiki/File:Collins_Barracks_Museum_courtyard_west.jpg)
 - **Category:** entertainment
 - **Price:** Free
@@ -121,3 +103,21 @@ Updated: 2026-12-12T22:48:49+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free New Year’s Day Concerts at Meeting House Square Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Sham
+
+## [Free photography workshop for parents and educators at Draíocht](https://commons.wikimedia.org/wiki/File:Dra%C3%ADocht_Arts_Centre_Blanchardstown_(2019).jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · Draíocht Arts Centre in Blanchardstown, Dublin 15. · Darren J. Prior · CC BY-SA 4.0 · resized · Photo source · Licence FREE EVENT Dublin Free photography workshop for parents and educators at Draíocht Explore framing and layering images with artist-educator Liadh Connolly. No p
+
+## [Free Santa Visit at Dún Laoghaire Shopping Centre](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-free-santa-shopping-centre-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** FREE EVENT Dublin Free Santa Visit at Dún Laoghaire Shopping Centre Meet Santa on Level 2. On Saturday 12 December only, catch Dún Laoghaire Choral Society from 10:30am to 1:30pm and Ukulele Hooley from 2pm in the same centre. For a second free stop, see The Space Between at nearby dlr LexIcon befor
+
+## [Free trad and ballads at Gogarty’s](https://commons.wikimedia.org/wiki/File:Ha'Penny_Bridge_in_Dublin,_Ireland.jpg)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** Location photograph · The River Liffey and Ha’penny Bridge, Dublin (2022). · Chris Rycroft · CC BY 2.0 · resized · Photo source · Licence FREE EVENT Dublin Free trad and ballads at Gogarty’s Hear live traditional Irish music and ballad singing in Temple Bar, with a daytime start each day. Venue: Gog
