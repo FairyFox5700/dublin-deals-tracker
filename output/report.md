@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-16T02:42:07+00:00
+Updated: 2026-12-16T17:39:26+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -68,12 +68,6 @@ Updated: 2026-12-16T02:42:07+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Booking required Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026, 3:30pm–8pm. Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the f
 
-## [Elf Prints and Patterns: free family workshop at Draíocht](https://freebie.ie/free-events/dublin/draiocht-elf-prints-patterns-dec19-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Booking required Elf Prints and Patterns: free family workshop at Draíocht Saturday 19 December 2026: 12:30–13:30 or 14:00–15:00. Draíocht More info & photo credit Try inks and mono-printing to make an elf-themed artwork. Choose the early or late one-hour session, wear cloth
-
 ## [Festive Explorer: free family art workshops at IMMA](https://freebie.ie/free-events/dublin/imma-festive-explorer-family-2026)
 - **Category:** entertainment
 - **Price:** Free
@@ -121,3 +115,9 @@ Updated: 2026-12-16T02:42:07+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free TradFest open session at Saggart Schoolhouse Sunday 24 January 2027 · 2–3pm Saggart Schoolhouse Community Centre More event info Bring an instrument and join the session, or come to listen. TradFest has scheduled this special Sunday event at Saggart Schoolhouse Communit
+
+## [Free Winter Light Walk at Cabinteely Park](https://freebie.ie/free-events/dublin/dublin-cabinteely-park-winter-light-walk-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Winter Light Walk at Cabinteely Park Monday to Friday, 4pm–8pm, through Friday 29 January 2027 Cabinteely Park More event info Follow the festoon lights through Cabinteely Park and look out for the Elf Tree. Go on a weekday after 4pm. Check council notices for which ent
