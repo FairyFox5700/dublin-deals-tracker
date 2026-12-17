@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-16T17:39:26+00:00
+Updated: 2026-12-17T13:52:24+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -31,6 +31,12 @@ Updated: 2026-12-16T17:39:26+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Airfield Estate Farmers Market in Dundrum Fridays and Saturdays, 09:00–14:30 Airfield Estate More event info Browse seasonal fruit and preserves from Goode Food Co. or pick up pastries at Sarah’s Natural Kitchen. Fridays also bring fresh fish from Kilmore Seafresh. The marke
+
+## [Alternative Side to Dublin: Free Walking Tour](https://freebie.ie/free-events/dublin/dublin-alternative-side-walking-tour-jan9-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Alternative Side to Dublin: Free Walking Tour Saturday 9 January 2027, 11am–1pm. Garden of Remembrance main gate More info & photo credit See a different side of Dublin on a guided walk about the city’s lesser-known places and stories, from the Easter Rising to Moore Street 
 
 ## [Christmas Courtyard on O’Connell Street](https://freebie.ie/free-events/dublin/dublin-christmas-courtyard-oconnell-street-2026)
 - **Category:** entertainment
@@ -66,7 +72,7 @@ Updated: 2026-12-16T17:39:26+00:00
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Booking required Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026, 3:30pm–8pm. Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the f
+- **Location/details:** County Dublin Free entry Booking required Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026 Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the festival conce
 
 ## [Festive Explorer: free family art workshops at IMMA](https://freebie.ie/free-events/dublin/imma-festive-explorer-family-2026)
 - **Category:** entertainment
@@ -80,11 +86,23 @@ Updated: 2026-12-16T17:39:26+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free Dead Zoo Lab family tours and winter activities See dates & times Dead Zoo Lab More info & photo credit Explore the museum’s animal specimens on a short family tour, or drop in after Christmas for Ice Age Ireland and Mindful Mammals. A handy indoor pick for children age
 
+## [Free Learn to Cycle course for children in Corduff](https://freebie.ie/free-events/dublin/dublin-corduff-learn-to-cycle-jan2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Learn to Cycle course for children in Corduff Saturdays, 16 January to 20 February 2027, noon–12:45pm Corduff Sports Centre More info & photo credit Fingal’s indoor course helps children and teens with disabilities or additional needs learn to ride a two-wheel bike. It’
+
+## [Free Learn to Cycle course for children in Swords](https://freebie.ie/free-events/dublin/dublin-swords-learn-to-cycle-jan2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Learn to Cycle course for children in Swords Mondays, 11 January to 15 February 2027, 4–4:45pm Liam Rodgers Community Centre More info & photo credit This indoor Fingal course helps children and teens with disabilities or additional needs build confidence on a two-wheel
+
 ## [Free New Year’s Day Concerts at Dublin Castle](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-dublin-castle-concerts-2027)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Booking required Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027, 1pm–5pm. Dublin Castle More info & photo credit Pick Dublin Castle for Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Grainne Duffy and The Frank and Walters, plus street perfor
+- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
 
 ## [Free New Year’s Day Concerts at Meeting House Square](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-meeting-house-square-concerts-2027)
 - **Category:** entertainment
@@ -92,32 +110,14 @@ Updated: 2026-12-16T17:39:26+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Booking required Free New Year’s Day Concerts at Meeting House Square Friday 1 January 2027, 1pm–5pm. Meeting House Square More info & photo credit Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Shamrock Showband. This is an alternativ
 
+## [Free New Year’s Day Procession of Light in Dublin](https://freebie.ie/free-events/dublin/dublin-nyf-procession-of-light-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free New Year’s Day Procession of Light in Dublin Friday 1 January 2027, 5pm–6pm (Dublin time). Cook Street → Oliver Bond Street → Thomas Street → Dame Street More info & photo credit Watch lantern carriers, marching bands and stilt walkers light up Dublin. If you’re going t
+
 ## [Free photography workshop for parents and educators at Draíocht](https://freebie.ie/free-events/dublin/draiocht-parent-educator-photography-feb20-2027)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free photography workshop for parents and educators at Draíocht Saturday 20 February 2027, 15:00–16:30, Workshop Room. Draíocht More info & photo credit Explore framing and layering images with artist-educator Liadh Connolly. No photography experience or special equipment is
-
-## [Free Santa Visit at Dún Laoghaire Shopping Centre](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-free-santa-shopping-centre-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free Santa Visit at Dún Laoghaire Shopping Centre Saturday 12 and Saturday 19 December 2026, 2pm–6pm both days. Level 2 More event info Meet Santa on Level 2. On Saturday 12 December only, catch Dún Laoghaire Choral Society from 10:30am to 1:30pm and Ukulele Hooley from 2pm 
-
-## [Free TradFest family céilí in North Clondalkin](https://freebie.ie/free-events/dublin/dublin-tradfest-family-ceili-north-clondalkin-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free TradFest family céilí in North Clondalkin Saturday 23 January 2027, noon–1pm. North Clondalkin Library More event info Bring the family to North Clondalkin Library for a lunchtime céilí as part of TradFest 2027. The festival says everyone is welcome and there’s nothing 
-
-## [Free TradFest open session at Saggart Schoolhouse](https://freebie.ie/free-events/dublin/dublin-tradfest-saggart-schoolhouse-open-session-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free TradFest open session at Saggart Schoolhouse Sunday 24 January 2027 · 2–3pm Saggart Schoolhouse Community Centre More event info Bring an instrument and join the session, or come to listen. TradFest has scheduled this special Sunday event at Saggart Schoolhouse Communit
-
-## [Free Winter Light Walk at Cabinteely Park](https://freebie.ie/free-events/dublin/dublin-cabinteely-park-winter-light-walk-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free Winter Light Walk at Cabinteely Park Monday to Friday, 4pm–8pm, through Friday 29 January 2027 Cabinteely Park More event info Follow the festoon lights through Cabinteely Park and look out for the Elf Tree. Go on a weekday after 4pm. Check council notices for which ent
