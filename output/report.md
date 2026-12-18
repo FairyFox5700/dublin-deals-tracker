@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-17T13:52:24+00:00
+Updated: 2026-12-18T13:28:58+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -80,6 +80,12 @@ Updated: 2026-12-17T13:52:24+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Festive Explorer: free family art workshops at IMMA See dates & times Matheson Creativity Hub More info & photo credit Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Royal Hospital Kilmainham, Dublin 8, D08 FW31 When: Sunday
 
+## [Free artist talk with Raphael Hynes and Máire O’Sullivan in Drogheda](https://freebie.ie/free-events/louth/louth-drogheda-droichead-painters-in-conversation-jan13-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Louth Free entry Free artist talk with Raphael Hynes and Máire O’Sullivan in Drogheda Wednesday 13 January 2027 at 6:30 pm Dublin time Droichead Arts Centre gallery More event info Painters Raphael Hynes and Máire O’Sullivan join curator and artist Vivienne Byrne for an evening gallery conver
+
 ## [Free Dead Zoo Lab family tours and winter activities](https://freebie.ie/free-events/dublin/dublin-collins-barracks-dead-zoo-winter-family-2026)
 - **Category:** entertainment
 - **Price:** Free
@@ -98,26 +104,20 @@ Updated: 2026-12-17T13:52:24+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free Learn to Cycle course for children in Swords Mondays, 11 January to 15 February 2027, 4–4:45pm Liam Rodgers Community Centre More info & photo credit This indoor Fingal course helps children and teens with disabilities or additional needs build confidence on a two-wheel
 
-## [Free New Year’s Day Concerts at Dublin Castle](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-dublin-castle-concerts-2027)
+## [Free live Sunday DJ set at Fidelity Bar: Shrem with Daragh / Heat Werk](https://freebie.ie/free-events/dublin/dublin-fidelity-shrem-heat-werk-jan3-2027)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
+- **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Daragh / Heat Werk Sunday 3 January 2027 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Daragh / Heat Werk play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Ve
 
-## [Free New Year’s Day Concerts at Meeting House Square](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-meeting-house-square-concerts-2027)
+## [Free live Sunday DJ set at Fidelity Bar: Shrem with Giita](https://freebie.ie/free-events/dublin/dublin-fidelity-shrem-giita-dec27-2026)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Booking required Free New Year’s Day Concerts at Meeting House Square Friday 1 January 2027, 1pm–5pm. Meeting House Square More info & photo credit Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Shamrock Showband. This is an alternativ
+- **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Giita Sunday 27 December 2026 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Giita play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Venue: Fidelity Bar, 79 Qu
 
-## [Free New Year’s Day Procession of Light in Dublin](https://freebie.ie/free-events/dublin/dublin-nyf-procession-of-light-2027)
+## [Free live trad at Walters: Crinú](https://freebie.ie/free-events/dublin/dublin-walters-crinu-dec29-2026)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Procession of Light in Dublin Friday 1 January 2027, 5pm–6pm (Dublin time). Cook Street → Oliver Bond Street → Thomas Street → Dame Street More info & photo credit Watch lantern carriers, marching bands and stilt walkers light up Dublin. If you’re going t
-
-## [Free photography workshop for parents and educators at Draíocht](https://freebie.ie/free-events/dublin/draiocht-parent-educator-photography-feb20-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free photography workshop for parents and educators at Draíocht Saturday 20 February 2027, 15:00–16:30, Workshop Room. Draíocht More info & photo credit Explore framing and layering images with artist-educator Liadh Connolly. No photography experience or special equipment is
+- **Location/details:** County Dublin Free entry Free live trad at Walters: Crinú Tuesday 29 December 2026 · starts 20:00; finish time not published Walters More info & photo credit Walk Dún Laoghaire’s East Pier in daylight, then catch Crinú at Walters from 8pm. DART runs to a Saturday timetable; check your last train hom
