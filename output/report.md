@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-18T13:28:58+00:00
+Updated: 2026-12-19T12:51:22+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
