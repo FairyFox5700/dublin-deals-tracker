@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-19T12:51:22+00:00
+Updated: 2026-12-20T12:57:09+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -25,12 +25,6 @@ Updated: 2026-12-19T12:51:22+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry AIB Young Portrait Prize 2026: Free Dublin Art Exhibition 14 November 2026 – 14 March 2027 Portrait Gallery (Room 23) More info & photo credit See free art in Dublin at the AIB Young Portrait Prize 2026 in the National Gallery of Ireland. Discover portraits created by young 
-
-## [Airfield Estate Farmers Market in Dundrum](https://freebie.ie/free-events/dublin/airfield-estate-farmers-market)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Airfield Estate Farmers Market in Dundrum Fridays and Saturdays, 09:00–14:30 Airfield Estate More event info Browse seasonal fruit and preserves from Goode Food Co. or pick up pastries at Sarah’s Natural Kitchen. Fridays also bring fresh fish from Kilmore Seafresh. The marke
 
 ## [Alternative Side to Dublin: Free Walking Tour](https://freebie.ie/free-events/dublin/dublin-alternative-side-walking-tour-jan9-2027)
 - **Category:** entertainment
@@ -61,6 +55,12 @@ Updated: 2026-12-19T12:51:22+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Dublin by Dusk: free Live Aid exhibition evening See dates & times National Photographic Archive More info & photo credit Explore the Live Aid exhibition after normal daytime hours, with recorded music from the 1985 concerts. This is an exhibition visit, not a live gig. Venu
+
+## [Dublin City Flea Market at Lost Lane](https://freebie.ie/free-events/dublin/dublin-city-flea-market-lost-lane-jan16-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Dublin City Flea Market at Lost Lane Saturday 16 January 2027, noon–4pm. Lost Lane More info & photo credit Browse vintage clothes, art and handmade pieces from more than 40 sellers at Alternative Dublin’s city-centre flea market. The market is upstairs and there’s no lift. 
 
 ## [Dublin Twinkle Trail: free Christmas lights walk](https://freebie.ie/free-events/dublin/dublin-twinkle-trail-christmas-lights-2026)
 - **Category:** entertainment
