@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-20T12:57:09+00:00
+Updated: 2026-12-21T16:24:22+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -32,11 +32,11 @@ Updated: 2026-12-20T12:57:09+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Alternative Side to Dublin: Free Walking Tour Saturday 9 January 2027, 11am–1pm. Garden of Remembrance main gate More info & photo credit See a different side of Dublin on a guided walk about the city’s lesser-known places and stories, from the Easter Rising to Moore Street 
 
-## [Christmas Courtyard on O’Connell Street](https://freebie.ie/free-events/dublin/dublin-christmas-courtyard-oconnell-street-2026)
+## [Carrolls Irish Gifts: 10% newsletter discount](https://commons.wikimedia.org/wiki/File:Carroll%27s_Gift_Shop_in_Westmoorland_Street_-_geograph.org.uk_-_1731748.jpg)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Christmas Courtyard on O’Connell Street See dates & times Upper O’Connell Street More info & photo credit Browse local stalls under a 40-foot Christmas tree. The programme includes the Midnight Toyshop circus, children’s crafts and face painting, but activity times haven’t b
+- **Location/details:** Carrolls Irish Gifts on Westmoreland Street, Dublin. Archive shop photograph. · Eric Jones · CC BY-SA 2.0 · resized · Photo source · Licence SAVE · PURCHASE REQUIRED Ireland Carrolls Irish Gifts: 10% newsletter discount Sign up through the retailer’s official newsletter form to receive your own code
 
 ## [Cló Gaelach: Free TradFest Calligraphy Workshop](https://freebie.ie/free-events/dublin/dublin-tradfest-clo-gaelach-calligraphy-tallaght-2027)
 - **Category:** entertainment
@@ -66,19 +66,19 @@ Updated: 2026-12-20T12:57:09+00:00
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Dublin Twinkle Trail: free Christmas lights walk 1–23 December 2026 GPO More info & photo credit Start at the GPO on O’Connell Street for the Christmas projection. Cross the rainbow arches on Millennium Bridge, then finish at Barnardo Square beside City Hall, where artwork b
+- **Location/details:** County Dublin Free entry Dublin Twinkle Trail: free Christmas lights walk 1–23 December 2026 Custom House Quay More info & photo credit Take a free festive walk along the Liffey: see Christmas projections at the Custom House, illuminated arches on Millennium Bridge and the giant snow globe at George
+
+## [Dún Laoghaire Record Fair](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-record-fair-dec27-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Dún Laoghaire Record Fair Sunday 27 December 2026 · 12:00–17:00 Volume Records & Books (basement) More info & photo credit Browse vinyl, CDs and cassettes in the basement of Volume Records & Books. The fair is free to visit, even if you leave empty-handed. Venue: Volume Reco
 
 ## [Echoes of Ireland: Free Dublin Castle Concerts](https://freebie.ie/free-events/dublin/dublin-nyf-echoes-of-ireland-dublin-castle-2026)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Booking required Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026 Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the festival conce
-
-## [Festive Explorer: free family art workshops at IMMA](https://freebie.ie/free-events/dublin/imma-festive-explorer-family-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Festive Explorer: free family art workshops at IMMA See dates & times Matheson Creativity Hub More info & photo credit Explore art together and make a festive piece to take home. Venue: Matheson Creativity Hub, IMMA, Royal Hospital Kilmainham, Dublin 8, D08 FW31 When: Sunday
 
 ## [Free artist talk with Raphael Hynes and Máire O’Sullivan in Drogheda](https://freebie.ie/free-events/louth/louth-drogheda-droichead-painters-in-conversation-jan13-2027)
 - **Category:** entertainment
@@ -91,6 +91,12 @@ Updated: 2026-12-20T12:57:09+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free Dead Zoo Lab family tours and winter activities See dates & times Dead Zoo Lab More info & photo credit Explore the museum’s animal specimens on a short family tour, or drop in after Christmas for Ice Age Ireland and Mindful Mammals. A handy indoor pick for children age
+
+## [Free Dublin NYF Music Trail, with Kit James](https://freebie.ie/free-events/dublin/dublin-nyf-music-trail-dec30-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Dublin NYF Music Trail, with Kit James Wednesday 30 December 2026 · Trail 18:00–21:00 Participating Dublin city venues. Kit James: O’Donoghue’s More info & photo credit Start at O’Donoghue’s for Kit James, Freebie’s first Artist Spotlight, or pick another free set on th
 
 ## [Free Learn to Cycle course for children in Corduff](https://freebie.ie/free-events/dublin/dublin-corduff-learn-to-cycle-jan2027)
 - **Category:** entertainment
@@ -115,9 +121,3 @@ Updated: 2026-12-20T12:57:09+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Giita Sunday 27 December 2026 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Giita play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Venue: Fidelity Bar, 79 Qu
-
-## [Free live trad at Walters: Crinú](https://freebie.ie/free-events/dublin/dublin-walters-crinu-dec29-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free live trad at Walters: Crinú Tuesday 29 December 2026 · starts 20:00; finish time not published Walters More info & photo credit Walk Dún Laoghaire’s East Pier in daylight, then catch Crinú at Walters from 8pm. DART runs to a Saturday timetable; check your last train hom
