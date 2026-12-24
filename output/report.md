@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-23T14:28:57+00:00
+Updated: 2026-12-24T14:29:34+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -38,6 +38,12 @@ Updated: 2026-12-23T14:28:57+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Carrolls Irish Gifts on Westmoreland Street, Dublin. Archive shop photograph. · Eric Jones · CC BY-SA 2.0 · resized · Photo source · Licence SAVE · PURCHASE REQUIRED Ireland Carrolls Irish Gifts: 10% newsletter discount Sign up through the retailer’s official newsletter form to receive your own code
 
+## [Christmas Eve carols live on RTÉ Radio 1](https://freebie.ie/free-events/dublin/dublin-christmas-eve-carols-rte-radio1-dec24-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Christmas Eve carols live on RTÉ Radio 1 Thursday 24 December 2026 at 16:00 Irish time Listen from home on RTÉ Radio 1;… More event info Staying in on Christmas Eve? From 4pm Thursday, hear Saint Patrick’s Cathedral’s carols and readings live on RTÉ Radio 1. The in-person se
+
 ## [Cló Gaelach: Free TradFest Calligraphy Workshop](https://freebie.ie/free-events/dublin/dublin-tradfest-clo-gaelach-calligraphy-tallaght-2027)
 - **Category:** entertainment
 - **Price:** Free
@@ -61,12 +67,6 @@ Updated: 2026-12-23T14:28:57+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Dublin City Flea Market at Lost Lane Saturday 16 January 2027, noon–4pm. Lost Lane More info & photo credit Browse vintage clothes, art and handmade pieces from more than 40 sellers at Alternative Dublin’s city-centre flea market. The market is upstairs and there’s no lift. 
-
-## [Dublin Twinkle Trail: free Christmas lights walk](https://freebie.ie/free-events/dublin/dublin-twinkle-trail-christmas-lights-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Dublin Twinkle Trail: free Christmas lights walk 1–23 December 2026 Custom House Quay More info & photo credit Take a free festive walk along the Liffey: see Christmas projections at the Custom House, illuminated arches on Millennium Bridge and the giant snow globe at George
 
 ## [Dún Laoghaire Record Fair](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-record-fair-dec27-2026)
 - **Category:** entertainment
