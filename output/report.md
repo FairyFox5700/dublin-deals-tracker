@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-24T14:29:34+00:00
+Updated: 2026-12-25T14:23:01+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -38,12 +38,6 @@ Updated: 2026-12-24T14:29:34+00:00
 - **Match score:** 7.75/10
 - **Location/details:** Carrolls Irish Gifts on Westmoreland Street, Dublin. Archive shop photograph. · Eric Jones · CC BY-SA 2.0 · resized · Photo source · Licence SAVE · PURCHASE REQUIRED Ireland Carrolls Irish Gifts: 10% newsletter discount Sign up through the retailer’s official newsletter form to receive your own code
 
-## [Christmas Eve carols live on RTÉ Radio 1](https://freebie.ie/free-events/dublin/dublin-christmas-eve-carols-rte-radio1-dec24-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Christmas Eve carols live on RTÉ Radio 1 Thursday 24 December 2026 at 16:00 Irish time Listen from home on RTÉ Radio 1;… More event info Staying in on Christmas Eve? From 4pm Thursday, hear Saint Patrick’s Cathedral’s carols and readings live on RTÉ Radio 1. The in-person se
-
 ## [Cló Gaelach: Free TradFest Calligraphy Workshop](https://freebie.ie/free-events/dublin/dublin-tradfest-clo-gaelach-calligraphy-tallaght-2027)
 - **Category:** entertainment
 - **Price:** Free
@@ -78,7 +72,7 @@ Updated: 2026-12-24T14:29:34+00:00
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Booking required Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026 Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the festival conce
+- **Location/details:** County Dublin Free entry Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026 Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the festival concert programme, not
 
 ## [Free artist talk with Raphael Hynes and Máire O’Sullivan in Drogheda](https://freebie.ie/free-events/louth/louth-drogheda-droichead-painters-in-conversation-jan13-2027)
 - **Category:** entertainment
@@ -121,3 +115,9 @@ Updated: 2026-12-24T14:29:34+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Giita Sunday 27 December 2026 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Giita play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Venue: Fidelity Bar, 79 Qu
+
+## [Free live trad at Walters: Crinú](https://freebie.ie/free-events/dublin/dublin-walters-crinu-dec29-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free live trad at Walters: Crinú Tuesday 29 December 2026 · starts 20:00; finish time not published Walters More info & photo credit Walk Dún Laoghaire’s East Pier in daylight, then catch Crinú at Walters from 8pm. DART runs to a Saturday timetable; check your last train hom
