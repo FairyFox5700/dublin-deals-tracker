@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-25T14:23:01+00:00
+Updated: 2026-12-26T13:51:48+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -116,8 +116,8 @@ Updated: 2026-12-25T14:23:01+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Giita Sunday 27 December 2026 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Giita play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Venue: Fidelity Bar, 79 Qu
 
-## [Free live trad at Walters: Crinú](https://freebie.ie/free-events/dublin/dublin-walters-crinu-dec29-2026)
+## [Free live trad at Walters: Monday 28 December](https://freebie.ie/free-events/dublin/dublin-walters-river-chancers-dec28-2026)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free live trad at Walters: Crinú Tuesday 29 December 2026 · starts 20:00; finish time not published Walters More info & photo credit Walk Dún Laoghaire’s East Pier in daylight, then catch Crinú at Walters from 8pm. DART runs to a Saturday timetable; check your last train hom
+- **Location/details:** County Dublin Free entry Free live trad at Walters: Monday 28 December See dates & times Walters More info & photo credit Free trad at Walters from 7pm. The pub’s latest poster lists John O’Brien Trio; the festival timetable lists Reeltide. Check the act with Walters before setting out. Venue: Walte
