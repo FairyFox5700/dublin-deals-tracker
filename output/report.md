@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-27T14:05:11+00:00
+Updated: 2026-12-28T17:21:07+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -62,12 +62,6 @@ Updated: 2026-12-27T14:05:11+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Dublin City Flea Market at Lost Lane Saturday 16 January 2027, noon–4pm. Lost Lane More info & photo credit Browse vintage clothes, art and handmade pieces from more than 40 sellers at Alternative Dublin’s city-centre flea market. The market is upstairs and there’s no lift. 
 
-## [Dún Laoghaire Record Fair](https://freebie.ie/free-events/dublin/dublin-dun-laoghaire-record-fair-dec27-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Dún Laoghaire Record Fair Sunday 27 December 2026 · 12:00–17:00 Volume Records & Books (basement) More info & photo credit Browse vinyl, CDs and cassettes in the basement of Volume Records & Books. The fair is free to visit, even if you leave empty-handed. Venue: Volume Reco
-
 ## [Echoes of Ireland: Free Dublin Castle Concerts](https://freebie.ie/free-events/dublin/dublin-nyf-echoes-of-ireland-dublin-castle-2026)
 - **Category:** entertainment
 - **Price:** Free
@@ -110,14 +104,20 @@ Updated: 2026-12-27T14:05:11+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Daragh / Heat Werk Sunday 3 January 2027 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Daragh / Heat Werk play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Ve
 
-## [Free live Sunday DJ set at Fidelity Bar: Shrem with Giita](https://freebie.ie/free-events/dublin/dublin-fidelity-shrem-giita-dec27-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Giita Sunday 27 December 2026 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Giita play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Venue: Fidelity Bar, 79 Qu
-
 ## [Free live trad at Walters: Monday 28 December](https://freebie.ie/free-events/dublin/dublin-walters-river-chancers-dec28-2026)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live trad at Walters: Monday 28 December See dates & times Walters More info & photo credit Free trad at Walters from 7pm. The pub’s latest poster lists John O’Brien Trio; the festival timetable lists Reeltide. Check the act with Walters before setting out. Venue: Walte
+
+## [Free Nativity craft exhibition at Rathfarnham Castle](https://freebie.ie/free-events/dublin/dublin-rathfarnham-castle-nativity-craft-2026)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Nativity craft exhibition at Rathfarnham Castle Listed dates: 19, 20, 30 and 31 December 2026; 2, 3 and 6 January 2027 Rathfarnham Castle More event info See Nativity scenes designed in Italy and made by Irish craftspeople working with natural materials. For Wednesday 3
+
+## [Free New Year’s Day Concerts at Dublin Castle](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-dublin-castle-concerts-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
