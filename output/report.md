@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-28T17:21:07+00:00
+Updated: 2026-12-29T15:30:10+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -104,12 +104,6 @@ Updated: 2026-12-28T17:21:07+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Daragh / Heat Werk Sunday 3 January 2027 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Daragh / Heat Werk play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Ve
 
-## [Free live trad at Walters: Monday 28 December](https://freebie.ie/free-events/dublin/dublin-walters-river-chancers-dec28-2026)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free live trad at Walters: Monday 28 December See dates & times Walters More info & photo credit Free trad at Walters from 7pm. The pub’s latest poster lists John O’Brien Trio; the festival timetable lists Reeltide. Check the act with Walters before setting out. Venue: Walte
-
 ## [Free Nativity craft exhibition at Rathfarnham Castle](https://freebie.ie/free-events/dublin/dublin-rathfarnham-castle-nativity-craft-2026)
 - **Category:** entertainment
 - **Price:** Free
@@ -121,3 +115,9 @@ Updated: 2026-12-28T17:21:07+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
+
+## [Free New Year’s Day Concerts at Meeting House Square](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-meeting-house-square-concerts-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Meeting House Square Friday 1 January 2027, 1pm–5pm. Meeting House Square More info & photo credit Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Shamrock Showband. This is an alternative to the Dublin C
