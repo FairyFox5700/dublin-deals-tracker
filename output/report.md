@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-29T15:30:10+00:00
+Updated: 2026-12-30T14:46:36+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -54,7 +54,7 @@ Updated: 2026-12-29T15:30:10+00:00
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Dublin by Dusk: free Live Aid exhibition evening See dates & times National Photographic Archive More info & photo credit Explore the Live Aid exhibition after normal daytime hours, with recorded music from the 1985 concerts. This is an exhibition visit, not a live gig. Venu
+- **Location/details:** County Dublin Free entry Dublin by Dusk: free Live Aid exhibition evening See dates & times National Photographic Archive More info & photo credit Explore the Live Aid exhibition after normal daytime hours, with recorded music from the 1985 concerts. This is an exhibition visit, not a live gig. On T
 
 ## [Dublin City Flea Market at Lost Lane](https://freebie.ie/free-events/dublin/dublin-city-flea-market-lost-lane-jan16-2027)
 - **Category:** entertainment
@@ -67,6 +67,12 @@ Updated: 2026-12-29T15:30:10+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Echoes of Ireland: Free Dublin Castle Concerts Wednesday 30 December 2026 Dublin Castle More info & photo credit Four live sets at Dublin Castle, with Jamie McIntyre, Dylan Flynn and the Dead Poets, Sorcha Richardson and RuntheRed. This is the festival concert programme, not
+
+## [Free 3D-printed bookmark workshop for teens in Blanchardstown](https://freebie.ie/free-events/dublin/dublin-blanchardstown-3d-bookmarks-teens-jan9-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free 3D-printed bookmark workshop for teens in Blanchardstown Saturday 9 January 2027 · 2pm–4pm. Blanchardstown Library More info & photo credit Create your own bookmark and learn basic 3D modelling at Blanchardstown Library's Makerspace. A hands-on, indoor Saturday activity
 
 ## [Free artist talk with Raphael Hynes and Máire O’Sullivan in Drogheda](https://freebie.ie/free-events/louth/louth-drogheda-droichead-painters-in-conversation-jan13-2027)
 - **Category:** entertainment
@@ -115,9 +121,3 @@ Updated: 2026-12-29T15:30:10+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
-
-## [Free New Year’s Day Concerts at Meeting House Square](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-meeting-house-square-concerts-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Meeting House Square Friday 1 January 2027, 1pm–5pm. Meeting House Square More info & photo credit Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Shamrock Showband. This is an alternative to the Dublin C
