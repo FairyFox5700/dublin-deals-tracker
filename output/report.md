@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2026-12-31T14:58:03+00:00
+Updated: 2027-01-01T15:27:34+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -98,6 +98,18 @@ Updated: 2026-12-31T14:58:03+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free live Sunday DJ set at Fidelity Bar: Shrem with Daragh / Heat Werk Sunday 3 January 2027 · 16:00–23:30 Fidelity Bar More info & photo credit Shrem and Daragh / Heat Werk play records at Fidelity Bar in Smithfield from 4pm. Free entry for over-18s; drinks are separate. Ve
 
+## [Free Lunchtime Cinema at IFI: Alternatives to Prison](https://freebie.ie/free-events/dublin/dublin-ifi-alternatives-to-prison-jan6-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Lunchtime Cinema at IFI: Alternatives to Prison Wednesday 6 January 2027, 12:40pm; 27 minutes Irish Film Institute More info & photo credit A 27-minute Radharc archive documentary from 1985 exploring different approaches to prisons in Ireland, with contributions from Fr
+
+## [Free Lunchtime Cinema at IFI: The Young Offender](https://freebie.ie/free-events/dublin/dublin-ifi-young-offender-jan4-2027)
+- **Category:** entertainment
+- **Price:** Free
+- **Match score:** 7.75/10
+- **Location/details:** County Dublin Free entry Free Lunchtime Cinema at IFI: The Young Offender Monday 4 January 2027, 12:45pm; 27 minutes Irish Film Institute More info & photo credit A 27-minute Radharc archive documentary from 1963, filmed at St Patrick’s Institution and featuring interviews with staff, young offender
+
 ## [Free Nativity craft exhibition at Rathfarnham Castle](https://freebie.ie/free-events/dublin/dublin-rathfarnham-castle-nativity-craft-2026)
 - **Category:** entertainment
 - **Price:** Free
@@ -109,15 +121,3 @@ Updated: 2026-12-31T14:58:03+00:00
 - **Price:** Free
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
-
-## [Free New Year’s Day Concerts at Meeting House Square](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-meeting-house-square-concerts-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Meeting House Square Friday 1 January 2027, 1pm–5pm. Meeting House Square More info & photo credit Spend New Year’s Day in Temple Bar with Absolute Lilt, Conleth Mc Geary, Heron Red and Shamrock Showband. This is an alternative to the Dublin C
-
-## [Free New Year’s Day Procession of Light in Dublin](https://freebie.ie/free-events/dublin/dublin-nyf-procession-of-light-2027)
-- **Category:** entertainment
-- **Price:** Free
-- **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Procession of Light in Dublin Friday 1 January 2027, 5pm–6pm (Dublin time). Cook Street → Oliver Bond Street → Thomas Street → Dame Street More info & photo credit Watch lantern carriers, marching bands and stilt walkers light up Dublin. If you’re going t
