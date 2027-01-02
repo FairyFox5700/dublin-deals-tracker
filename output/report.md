@@ -1,6 +1,6 @@
 # Dublin Deals
 
-Updated: 2027-01-01T15:27:34+00:00
+Updated: 2027-01-02T14:08:57+00:00
 
 ## [OSLO Health first yoga, barre or Pilates class free](https://www.oslohealth.ie/welcomeoffer/)
 - **Category:** fitness
@@ -116,8 +116,8 @@ Updated: 2027-01-01T15:27:34+00:00
 - **Match score:** 7.75/10
 - **Location/details:** County Dublin Free entry Free Nativity craft exhibition at Rathfarnham Castle Listed dates: 19, 20, 30 and 31 December 2026; 2, 3 and 6 January 2027 Rathfarnham Castle More event info See Nativity scenes designed in Italy and made by Irish craftspeople working with natural materials. For Wednesday 3
 
-## [Free New Year’s Day Concerts at Dublin Castle](https://freebie.ie/free-events/dublin/dublin-nyf-new-years-day-dublin-castle-concerts-2027)
+## [Free phone-free Irish class and social with ClubCraic](https://freebie.ie/free-events/dublin/dublin-clubcraic-free-irish-class-jan10-2027)
 - **Category:** entertainment
 - **Price:** Free
 - **Match score:** 7.75/10
-- **Location/details:** County Dublin Free entry Free New Year’s Day Concerts at Dublin Castle Friday 1 January 2027 Dublin Castle More info & photo credit Sharon Shannon’s Big Band, Jerry Fish, Camille O’Sullivan, Gráinne Duffy and The Frank and Walters play Dublin Castle. Pick this or the simultaneous Meeting House Squar
+- **Location/details:** County Dublin Free entry Free phone-free Irish class and social with ClubCraic Sunday 10 January 2027, 11am–1pm. Kirkos More info & photo credit Meet new people while trying a bit of Irish in a relaxed, tech-free setting. This is ClubCraic’s opening session: absolute beginners, fluent speakers and p
